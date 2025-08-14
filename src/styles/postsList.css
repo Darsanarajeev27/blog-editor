@@ -1,0 +1,101 @@
+.posts-container {
+  max-width: 100vw;
+  height: 100vh;
+  /* width: 100%; */
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  font-family: Inter;
+}
+
+.posts-header {
+  height:84px ;
+  display: flex;
+  /* align-items: center; */
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: space-between;
+}
+
+.header-content{
+  display: flex;
+  flex-direction: column;
+  /* flex-wrap: wrap; */
+  gap: 8px;
+  /* width: 100%; */
+}
+
+.posts-header h1 {
+  flex: 1;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.search-bar{
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding-left: 6px ;
+  padding-right: 33px;
+  width: 419px;
+  height: 36px;
+  border-radius: 8px;
+}
+
+.search-input {
+  padding: 6px 10px;
+  /* border: 1px solid #ddd; */
+  border:none;
+  outline: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+
+.new-post-btn {
+  /* background: #1f8ef1; */
+  background: #09090BE5;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 89px;
+  height: 36px;
+}
+
+.posts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.post-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.post-content h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.post-content p {
+  font-size: 14px;
+  color: #666;
+}
+
+.post-actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-left: 8px;
+}
